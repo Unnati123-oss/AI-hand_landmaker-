@@ -8,3 +8,4 @@ edges = cv2.Canny(blurred, 150, 150)
 cv2.imshow('Edges', edges)
 cv2.waitKey(0)
 
+2
